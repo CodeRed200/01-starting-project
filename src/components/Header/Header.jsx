@@ -1,5 +1,5 @@
-import reactImg from '../assets/react-core-concepts.png';
-
+import reactImg from '../../assets/react-core-concepts.png';
+import './Header.css'; // Css for this Header component 
 
 const reactDesriptions = ['Fundamental', 'Crucial', 'Core'];
 

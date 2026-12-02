@@ -1,6 +1,6 @@
 import componentImg from './assets/components.png';
 import {CORE_CONCEPTS } from './data.js';
-import Header from './components/Header.jsx'; // from Header.jsx, import the Header component
+import Header from './components/Header/Header.jsx'; // from Header.jsx, import the Header component
 import CoreConcepts from './components/CoreConcept.jsx'; // from CoreConcept.jsx, import the CoreConcepts component 
 
 
