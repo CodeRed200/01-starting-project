@@ -1,37 +1,8 @@
-
-import reactImg from './assets/react-core-concepts.png';
 import componentImg from './assets/components.png';
 import {CORE_CONCEPTS } from './data.js';
-const reactDesriptions = ['Fundamental', 'Crucial', 'Core'];
+import Header from './components/Header.jsx'; // from Header.jsx, import the Header component
+import CoreConcepts from './components/CoreConcept.jsx'; // from CoreConcept.jsx, import the CoreConcepts component 
 
-function genRandomInt(max){
-  return Math.floor(Math.random() * (max + 1));
-}
-
-
-
-function Header(){
-  const description = reactDesriptions[genRandomInt(reactDesriptions.length - 2)];
-  return(
-  <header>
-      <img src={reactImg} alt="Stylized atom" />
-        <h1>React Essentials</h1>
-        <p>
-          {description} React concepts you will need for almost any app you are
-          going to build!
-        </p>
-      </header>
-);
-}
-
-
-function CoreConcepts({image, title, description}) {
-  return <li>
-    <img src={image} alt={title} />
-    <h3>{title}</h3>
-    <p>{description}</p>
-  </li>
-}
 
 
 function App() {
